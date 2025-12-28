@@ -1,0 +1,12 @@
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+statsmodels
+xgboost
+imbalanced-learn
+scipy
+optuna
+joblib
+jupyter
